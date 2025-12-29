@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(to right, #3985db);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  font-size: 36px;
+  letter-spacing: 2px;
+}
+
+.header p {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #1a1a1a;
+  text-align: center;
+  padding: 15px 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: rgb(43, 0, 255);
+}
+
+/* HERO */
+.hero {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 42px;
+  color: rgb(255, 255, 255);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #ddd;
+}
+
+/* CONTENT */
+.content {
+  background-color: #111;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.content h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #1a1a1a;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .hero h2 {
+    font-size: 30px;
+  }
+}

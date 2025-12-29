@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Landing Page Bootstrap</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Tambahan untuk Footer -->
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+      }
+
+      main {
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">Kelompok 2</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Beranda</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Layanan</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- KONTEN UTAMA -->
+    <main>
+      <!-- HERO SECTION -->
+      <section class="bg-danger text-white text-center p-5">
+        <div class="container">
+          <h1 class="display-5 fw-bold">Selamat Datang di web kami</h1>
+          <p class="lead">Pengalaman balap modern dengan desain responsif</p>
+          <a href="#" class="btn btn-light btn-lg">Pelajari Lebih Lanjut</a>
+        </div>
+      </section>
+
+      <!-- CONTENT -->
+      <section class="py-5">
+        <div class="container">
+          <div class="row text-center">
+            <div class="col-md-4">
+              <h4>Cepat</h4>
+              <p>Pengembangan website lebih efisien dengan framework CSS.</p>
+            </div>
+            <div class="col-md-4">
+              <h4>Responsif</h4>
+              <p>Tampilan menyesuaikan berbagai ukuran layar.</p>
+            </div>
+            <div class="col-md-4">
+              <h4>Modern</h4>
+              <p>Menggunakan komponen UI yang konsisten dan profesional.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center p-3">
+      <p>&copy; 2025 Kelompok 2</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
